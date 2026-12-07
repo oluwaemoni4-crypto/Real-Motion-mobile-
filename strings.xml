@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RealMotion AI</string>
+    <string name="app_tagline">On-device AI transformation studio</string>
+
+    <!-- Dashboard -->
+    <string name="studio_face">Face Studio</string>
+    <string name="studio_clothing">Clothing Studio</string>
+    <string name="studio_voice">Voice Studio</string>
+    <string name="studio_camera">Live Camera</string>
+    <string name="studio_video">Video Studio</string>
+    <string name="studio_models">AI Model Library</string>
+    <string name="studio_settings">Settings</string>
+
+    <string name="responsible_use">Use reference faces, garments and voices only when you own them or have explicit permission. RealMotion AI is not built for deceptive impersonation or non-consensual identity manipulation.</string>
+</resources>
